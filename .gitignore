@@ -1,0 +1,30 @@
+# 构建产物
+/src/build-*/
+/src/build-*/**/*
+/classes-check/
+/classes-probe/
+/jvmtest/
+*.class
+*.dex
+*.apk
+*.idsig
+
+# 分发产物与本地文档
+/dist/
+
+# 签名文件（绝不入库）
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# 本地表格
+*.xlsx
+*.xls
+
+# 编辑器 / 系统
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

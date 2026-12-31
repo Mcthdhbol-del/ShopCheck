@@ -1,0 +1,3 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android" android:accessibilityFlags="flagReportViewIds" android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged" android:accessibilityFeedbackType="feedbackGeneric" android:canTakeScreenshot="true" android:canPerformGestures="true" android:canRetrieveWindowContent="true" android:packageNames="com.sankuai.meituan" android:notificationTimeout="150"/>
+
+
